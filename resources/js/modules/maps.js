@@ -56,7 +56,22 @@ const loadMapScript = () => {
   }
 }
 
-loadMapScript();
+// Mapbox is large and the map sits far down the page: load it only when the
+// map comes close to the viewport.
+const mapEl = document.getElementById('map');
+if (mapEl !== null) {
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        observer.disconnect();
+        loadMapScript();
+      }
+    }, { rootMargin: '400px 0px' });
+    observer.observe(mapEl);
+  } else {
+    loadMapScript();
+  }
+}
 
 
 

@@ -1,6 +1,11 @@
 <figure>
   <picture>
 
+    {{# skip_media: where this image is hidden (e.g. the desktop hero on mobile), serve a 1px placeholder so the real file is not downloaded #}}
+    {{ if skip_media }}
+      <source media="{{ skip_media }}" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    {{ /if }}
+
     {{ if (breakpoints | in_array('2xl')) }}
       <source media="(min-width: 1440px)" srcset="/assets/{{ image }}-2xl.avif" type="image/avif">
     {{ /if }}
