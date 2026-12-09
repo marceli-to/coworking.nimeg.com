@@ -1,9 +1,11 @@
 <figure>
   <picture>
 
-    {{# skip_media: where this image is hidden (e.g. the desktop hero on mobile), serve a 1px placeholder so the real file is not downloaded #}}
-    {{ if skip_media }}
-      <source media="{{ skip_media }}" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    {{# mobile: art-directed variant (e.g. square crop) for small screens, picked by the browser before the default sources #}}
+    {{ if mobile }}
+      <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.avif" type="image/avif">
+      <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.webp" type="image/webp">
+      <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.jpg" type="image/jpeg">
     {{ /if }}
 
     {{ if (breakpoints | in_array('2xl')) }}
