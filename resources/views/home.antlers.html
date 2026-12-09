@@ -2,8 +2,9 @@
   {{ partial:components/swiper/wrapper class="hidden md:block relative" }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header4" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header4"
+        priority="true"
+        alt="Coworker an Arbeitsplätzen mit Bildschirmen im Coworking Space" 
         width="1440" 
         height="664"
         :breakpoints="['xl', 'lg']"
@@ -11,8 +12,8 @@
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header5" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header5"
+        alt="Arbeitsbereich mit USM-Regalen und Stehleuchten" 
         width="1440" 
         height="664"
         :breakpoints="['xl', 'lg']"
@@ -20,8 +21,8 @@
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header1" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header1"
+        alt="Offener Coworking-Bereich mit Arbeitsplätzen und Pflanzen in Baden-Dättwil" 
         width="1440" 
         height="664"
         :breakpoints="['xl', 'lg']"
@@ -29,8 +30,8 @@
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header2" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header2"
+        alt="Coworking-Arbeitsplätze mit Akustikwänden und grossen Fensterfronten" 
         width="1440" 
         height="664"
         :breakpoints="['xl', 'lg']"
@@ -38,8 +39,8 @@
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header3" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header3"
+        alt="Dachterrasse mit Rundbank und Aussicht über Baden-Dättwil" 
         width="1440" 
         height="664"
         :breakpoints="['xl', 'lg']"
@@ -50,40 +51,41 @@
   {{ partial:components/swiper/wrapper class="block md:hidden relative" }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header4-mobile" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header4-mobile"
+        priority="true"
+        alt="Coworker an Arbeitsplätzen mit Bildschirmen im Coworking Space" 
         width="1000" 
         height="1000"
         class="md:hidden" }}
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header5-mobile" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header5-mobile"
+        alt="Arbeitsbereich mit USM-Regalen und Stehleuchten" 
         width="1000" 
         height="1000"
         class="md:hidden" }}
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header1-mobile" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header1-mobile"
+        alt="Offener Coworking-Bereich mit Arbeitsplätzen und Pflanzen in Baden-Dättwil" 
         width="1000" 
         height="1000"
         class="md:hidden" }}
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header2-mobile" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header2-mobile"
+        alt="Coworking-Arbeitsplätze mit Akustikwänden und grossen Fensterfronten" 
         width="1000" 
         height="1000"
         class="md:hidden" }}
     {{ /partial:components/swiper/slide }}
     {{ partial:components/swiper/slide }}
       {{ partial:components/media/image 
-        image="nimeg-coworking-spaces-daettwil-header3-mobile" 
-        alt="" 
+        image="nimeg-coworking-spaces-daettwil-header3-mobile"
+        alt="Dachterrasse mit Rundbank und Aussicht über Baden-Dättwil" 
         width="1000" 
         height="1000"
         class="md:hidden" }}
@@ -94,11 +96,7 @@
     <div class="md:absolute md:inset-0 md:w-full md:h-[calc(100%_-_60px)] z-[100]">
       <div class="md:grid md:grid-cols-12 md:gap-x-16 w-full max-w-page mx-auto">
 
-        <div class="absolute top-40  z-[100] left-20 md:relative md:top-0 md:left-0 md:col-span-3 xl:col-start-2 md:ml-20 lg:ml-40 xl:-ml-50 md:mt-45 lg:mt-75 xl:mt-125">
-          {{ partial:icons/badge class="size-145 lg:size-170 xl:size-[240px]" }}
-        </div>
-
-        <div class="md:col-span-9 lg:col-span-9 xl:col-span-5 md:col-start-6 xl:col-start-8 md:justify-self-end md:mt-50 md:mr-20 lg:mr-40 xl:mr-0 xl:mt-95">
+        <div class="md:col-start-4 md:col-end-13 xl:col-start-8 md:justify-self-end md:mt-50 md:mr-20 lg:mr-40 xl:mr-0 xl:mt-95">
           <article class="px-20 py-20 md:bg-white/80 md:inline-flex md:items-center md:p-30 lg:p-40 xl:p-60 w-auto md:max-w-[425px] lg:max-w-[500px] xl:max-w-[660px]">
             <div>
               <h1 class="text-3xl lg:text-4xl xl:text-5xl leading-[1.1] mb-20 xl:mb-40">
@@ -123,50 +121,50 @@
       {{ partial:components/swiper/wrapper }}
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt7" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt7"
+        alt="Arbeiten mit Laptop auf der Dachterrasse" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}  
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt8" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt8"
+        alt="Coworker an Arbeitsplätzen mit Aussicht auf die Hügel um Baden" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}  
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt1" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt1"
+        alt="Arbeitsplatz am Fenster mit USM-Regalen im Coworking Space" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt2" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt2"
+        alt="Meetingraum mit grossem Tisch und Bildschirm" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt3" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt3"
+        alt="Küche und Loungebereich im Coworking Space" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}  
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt4" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt4"
+        alt="Dachterrasse mit Sitzplätzen und Blick ins Grüne" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}  
         {{ partial:components/swiper/slide }}
           {{ partial:components/media/image 
-            image="nimeg-coworking-spaces-daettwil-projekt6" 
-            alt="" 
+            image="nimeg-coworking-spaces-daettwil-projekt6"
+        alt="Rückzugsnischen vor dem verglasten Meetingraum" 
             width="900" 
             height="900" }}
         {{ /partial:components/swiper/slide }}  
@@ -176,7 +174,7 @@
     <div class="md:col-span-6 xl:col-span-4 xl:col-start-2 md:order-1 flex flex-col justify-center">
       <article class="px-20 lg:px-60 xl:px-0 pt-20 md:pt-0">
         <h2 class="font-bold text-3xl lg:text-4xl xl:text-5xl mb-10 lg:mb-20">
-          Projekt
+          Coworking in <span class="whitespace-nowrap">Baden-Dättwil</span>
         </h2>
         <p>Wir vermieten stilvolle Co-Working Spaces oder einzelne Arbeitsplätze im Attikageschoss mit Dachterrasse im Täfernquartier, in Baden Dättwil.<br>Dieser Raum soll die bestmögliche Arbeitsatmosphäre für Produktivität und Kreativität schaffen. Um das zu erreichen haben unsere Partner alles gegeben:</p>
         <ul>
@@ -200,57 +198,57 @@
       {{ partial:components/swiper/wrapper }}
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot7" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot7"
+        alt="Besprechung im Meetingraum" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot8" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot8"
+        alt="Lounge mit Sesseln für Pausen und Gespräche" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot1" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot1"
+        alt="Arbeitsbereich mit Tischgruppe am Fenster" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot2" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot2"
+        alt="Lounge-Sofa im offenen Arbeitsbereich" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot3" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot3"
+        alt="Einzelarbeitsplätze mit Trennwänden und Aussicht ins Grüne" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot4" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot4"
+        alt="Reihen von Arbeitsplätzen mit Akustiktrennwänden" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot5" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot5"
+        alt="Lounge-Ecke mit Sesseln an der Fensterfront" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
       {{ partial:components/swiper/slide }}
         {{ partial:components/media/image 
-          image="nimeg-coworking-spaces-daettwil-angebot6" 
-          alt="" 
+          image="nimeg-coworking-spaces-daettwil-angebot6"
+        alt="Dachterrasse mit Tischen und Stühlen bei Sonnenschein" 
           width="900" 
           height="900" }}
       {{ /partial:components/swiper/slide }}  
@@ -260,11 +258,11 @@
     <div class="md:col-span-6 xl:col-span-4 xl:col-start-8 md:order-2 flex flex-col justify-center">
       <article class="px-20 lg:px-60 xl:px-0 pt-20 md:pt-0">
         <h2 class="font-bold text-3xl lg:text-4xl xl:text-5xl mb-10 lg:mb-20">
-          Angebot
+          Arbeitsplätze, Meetingraum &amp; Lounge
         </h2>
         <p>Es kann gewählt werden, zwischen Arbeitsbereichen oder Einzelplätzen. Grosse Fensterfronten sorgen für viel Tageslicht und eine fantastische Aussicht bis zu den Voralpen. Jeder kann den Aussenbereich, Meetingraum, die Lounge und die Küche nutzen. Internet, Drucker, Scanner und Schliessfächer stehen für alle zur Verfügung. Auf Wunsch kann ein Tiefgaragenstellplatz gemietet werden.
         <p>Dafür können auch verschiedene Dienstleistungen im administrativen Bereich genutzt werden - die besten Rahmenbedingungen für fokussiertes Arbeiten.</p>
-        <p>Für Preise zu den Angeboten nehmen Sie Kontakt auf via <a href="mailto:co@nimeg.com">Mail</a>, <a href="tel:0628735025" title="Rufen Sie uns an" >Telefon</a> oder <a href="#kontakt">Kontaktformular</a></p>
+        <p>Für Preise zu den Angeboten nehmen Sie Kontakt auf via <a href="mailto:co@nimeg.com">Mail</a>, <a href="tel:+41628735025" title="Rufen Sie uns an" >Telefon</a> oder <a href="#kontakt">Kontaktformular</a></p>
       </article>
     </div>
 
@@ -284,7 +282,7 @@
     <div class="md:col-span-6 xl:col-span-4 xl:col-start-2 md:order-1 flex flex-col justify-center">
       <article class="px-20 lg:px-60 xl:px-0 pt-20 md:pt-0">
         <h2 class="font-bold text-3xl lg:text-4xl xl:text-5xl mb-10 lg:mb-20">
-          Lage
+          Lage: <span class="whitespace-nowrap">3 Minuten</span> zur A1
         </h2>
         <p>Das Täfernquartier liegt in Dättwil, 10 Minuten vom Stadtzentrum Baden und 3 Minuten vom Autobahnanschluss A1 entfernt. Zwischen Zürich und Aarau gelegen ist die Anbindung mit dem Auto oder den öffentlichen Verkehrsmitteln ideal, wenn man in alle Richtungen flexibel bleiben will oder den Stau nach Zürich einfach auslassen möchte. Die Verbindung in sämtliche Wirtschaftsregionen ist perfekt. Unternehmen können so von der optimalen Lage profitieren.</p>
         <p><a href="https://maps.app.goo.gl/EtX3eDTKU456GShG7" target="_blank" title="Google Maps">Google Maps</a></p>
@@ -301,9 +299,9 @@
     <div class="md:col-span-6 xl:col-span-4 xl:col-start-8 order-1 md:order-2 flex flex-col justify-center">
       <article class="px-20 lg:px-60 xl:px-0 md:pt-0 mb-20 md:mb-0">
         <h2 class="font-bold text-3xl lg:text-4xl xl:text-5xl mb-10 lg:mb-20">
-          Kontakt
+          Besichtigung &amp; Kontakt
         </h2>
-        <p>Bei Interesse oder für weitere Informationen stehen wir Ihnen gerne zur Verfügung. Kontaktieren Sie uns über das Formular oder rufen Sie uns unter <a href="tel:0628735025" title="Rufen Sie uns an">062&nbsp;873&nbsp;50&nbsp;25</a> direkt an.</p>
+        <p>Bei Interesse oder für weitere Informationen stehen wir Ihnen gerne zur Verfügung. Kontaktieren Sie uns über das Formular oder rufen Sie uns unter <a href="tel:+41628735025" title="Rufen Sie uns an">+41&nbsp;62&nbsp;873&nbsp;50&nbsp;25</a> direkt an.</p>
       </article>
     </div>
 

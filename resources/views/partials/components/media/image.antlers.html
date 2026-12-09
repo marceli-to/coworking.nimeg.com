@@ -40,7 +40,7 @@
       height="{{ height }}" 
       width="{{ width }}"
       class="block w-full h-auto {{ class }}"
-      loading="lazy">
+      {{ if priority }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ /if }}>
 
   </picture>
 </figure>

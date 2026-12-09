@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cp
+
+Sitemap: https://coworking.nimeg.com/sitemap.xml

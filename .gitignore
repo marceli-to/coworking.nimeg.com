@@ -18,7 +18,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
-public/robots.txt
 public/.htaccess
 INSTALL.txt
 

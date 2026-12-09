@@ -47,7 +47,7 @@ Already good: HTTPS with an http→https 301, `lang="de"`, gzip, AVIF/WebP with 
    - Make them editable per page: add `seo_title` and `seo_description` to the page blueprint and fall back to the config values.
    - Add a canonical, `summary_large_image`, fix the head bugs (#13), and compress `opengraph.jpg` to under 200 KB.
 4. **JSON-LD** in the head (LocalBusiness, `additionalType` = coworking space):
-   name, url, logo, image[], telephone `+41 62 873 50 25`, email, address (Täfernstrasse 14a, 5405 Baden), geo (take it from the Mapbox config), openingHoursSpecification, priceRange, amenityFeature (Dachterrasse, Meetingraum, Lounge, Küche, Drucker/Scanner, Schliessfächer, Tiefgarage), sameAs (Google Business Profile, LinkedIn).
+   name, url, logo, image[], telephone `+41 62 873 50 25`, email, address (Täfernstrasse 14a, 5405 Baden-Dättwil), geo (take it from the Mapbox config), openingHoursSpecification, priceRange, amenityFeature (Dachterrasse, Meetingraum, Lounge, Küche, Drucker/Scanner, Schliessfächer, Tiefgarage), sameAs (Google Business Profile, LinkedIn).
 5. **Images**: write descriptive alt texts (e.g. "Coworking-Arbeitsplätze mit USM-Möbeln und Blick auf die Voralpen, Baden-Dättwil"). Make the first hero slide `loading="eager" fetchpriority="high"` and lazy-load only the others.
 6. **NAP**: use one phone format everywhere and make the footer address match the Google Business Profile exactly.
 7. **Server**: 301 `www.` to the apex host.

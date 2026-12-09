@@ -20,7 +20,7 @@ Items marked (*) need input from the client, or we write a proposal for them to 
 ### Hoch
 - [ ] Meta description: set `meta_description` in `config/client.php`, add `seo_title` / `seo_description` fields to the page blueprint, use them in `resources/views/partials/layout/head.antlers.html`
 - [ ] Title, e.g. "Coworking Baden-Dättwil – Arbeitsplätze & Büros mit Aussicht | nimeg CO" (`layout/head`, `is_homepage` branch)
-- [ ] JSON-LD LocalBusiness in head (name, address Täfernstrasse 14a 5405 Baden, phone, email, geo, opening hours, amenities, sameAs)
+- [ ] JSON-LD LocalBusiness in head (name, address Täfernstrasse 14a 5405 Baden-Dättwil, phone, email, geo, opening hours, amenities, sameAs)
 - [ ] (*) Facts block: prices, desk types, opening hours, terms
 - [ ] (*) Subpages: optional, not part of the first round
 
