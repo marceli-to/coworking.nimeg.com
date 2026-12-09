@@ -3,21 +3,21 @@
 
     {{# mobile: art-directed variant (e.g. square crop) for small screens, picked by the browser before the default sources #}}
     {{ if mobile }}
-      <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.avif" type="image/avif">
+      <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.avif?v=2" type="image/avif">
       <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.webp" type="image/webp">
       <source media="(max-width: 767px)" srcset="/assets/{{ mobile }}.jpg" type="image/jpeg">
     {{ /if }}
 
     {{ if (breakpoints | in_array('2xl')) }}
-      <source media="(min-width: 1440px)" srcset="/assets/{{ image }}-2xl.avif" type="image/avif">
+      <source media="(min-width: 1440px)" srcset="/assets/{{ image }}-2xl.avif?v=2" type="image/avif">
     {{ /if }}
     {{ if (breakpoints | in_array('xl')) }}
-      <source media="(min-width: 1280px)" srcset="/assets/{{ image }}-xl.avif" type="image/avif">
+      <source media="(min-width: 1280px)" srcset="/assets/{{ image }}-xl.avif?v=2" type="image/avif">
     {{ /if }}
     {{ if (breakpoints | in_array('lg')) }}
-      <source media="(min-width: 1024px)" srcset="/assets/{{ image }}-lg.avif" type="image/avif">
+      <source media="(min-width: 1024px)" srcset="/assets/{{ image }}-lg.avif?v=2" type="image/avif">
     {{ /if }}
-    <source srcset="/assets/{{ image }}.avif" type="image/avif">
+    <source srcset="/assets/{{ image }}.avif?v=2" type="image/avif">
 
     {{ if (breakpoints | in_array('2xl')) }}
       <source media="(min-width: 1440px)" srcset="/assets/{{ image }}-2xl.webp" type="image/webp">
