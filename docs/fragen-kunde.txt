@@ -1,0 +1,18 @@
+Hallo
+
+Danke für die Angaben. Im Anhang findest du die Texte für die Website, jetzt in der Du-Form. Lies sie bitte gegen und schick mir Korrekturen einfach per Mail.
+
+Ein paar Punkte sind noch offen (in den Texten mit [?] markiert):
+
+1. WLAN/Internet: Ist es inbegriffen? Es fehlt in deiner Liste.
+2. Drucker/Scanner: Auf der Website stehen sie heute. Gibt es sie noch?
+3. Kündigungsfrist: Gilt nach den 3 Monaten eine Frist (z. B. 1 Monat)?
+4. Tagespass: Gibt es keinen? Dann schreibe ich in den FAQ «Nein».
+5. Heute steht auf der Website, man könne zwischen Arbeitsbereichen und Einzelplätzen wählen und administrative Dienstleistungen nutzen. Gibt es das noch, oder nur noch die 12 Fix Desks?
+6. Ist der Preis von CHF 420.– inkl. MwSt.?
+
+Zu coworking.ch: Ich habe es vorgeschlagen, weil es eines der bekanntesten Schweizer Verzeichnisse für Coworking Spaces ist. Leute, die gezielt einen Platz suchen, schauen dort, und der Eintrag gibt einen Link auf eure Website. Mit dem kostenpflichtigen Eintrag habe ich aber selbst keine Erfahrung und kann nicht sagen, wie viele Anfragen er bringt. Wichtiger sind das Google-Unternehmensprofil, local.ch und search.ch, und die habt ihr jetzt. Mein Vorschlag: coworking.ch vorerst weglassen. In 4–8 Wochen schauen wir in der Search Console nach, wie ihr gefunden werdet, und entscheiden dann, ob sich ein bezahlter Eintrag lohnt.
+
+Danke auch fürs Anlegen des Unternehmensprofils und das Anpassen von local und search.
+
+Gruss
